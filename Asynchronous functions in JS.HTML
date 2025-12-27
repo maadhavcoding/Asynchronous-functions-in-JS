@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Asynchronous functions in JS</title>
+</head>
+<body>
+    <h2>Asynchronous functions in JS</h2>
+    <h1 id="result"></h1>
+    <script>
+        async function product(a,b) {
+            let response = await a * b;
+            display(response);
+        }
+        function display(some) {
+            document.getElementById("result").innerHTML = some;
+        }
+        product(3,30);
+    </script>
+</body>
+</html>
